@@ -79,6 +79,6 @@ I am a 5th-semester Informatics Engineering undergraduate at **UIN Syarif Hidaya
 ### GitHub Overview
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rzkydstyn&show_icons=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=94A3B8" alt="rzkydstyn GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rzkydstyn&layout=compact&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=94A3B8" alt="Top Languages" />
+  <img height="165" src="https://URL-VERCEL-BARU-KAMU.vercel.app/api?username=rzkydstyn&show_icons=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=94A3B8" alt="rzkydstyn GitHub Stats" />
+  <img height="165" src="https://URL-VERCEL-BARU-KAMU.vercel.app/api/top-langs/?username=rzkydstyn&layout=compact&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=94A3B8" alt="Top Languages" />
 </p>
